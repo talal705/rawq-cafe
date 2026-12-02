@@ -59,10 +59,10 @@ A size `label`, `ml` or `price` set to `null` shows «قيد المراجعة» 
 | Where | Source |
 | --- | --- |
 | All ten products | Supplied by the project owner (`images/`). |
-| Hero (steaming cup at a window) | Unsplash — Charmil Gandhi, `MK60jE_6zXU`, saved as `images/hero-steam-*.jpg` |
+| Hero (café interior: seating and counter) | Supplied by the project owner (`images/rawq-cafe-interior*.jpg`). |
 | Story (window seat overlooking a walkway) | Supplied by the project owner (`images/rawq-window-view*.jpg`). |
 
-The hero is the only Unsplash photo. It is stored in the project (the Unsplash licence allows downloading and reuse) because the live page cannot load images from other sites. It was picked from search results filtered to the free licence, with a "Free Photo" page and a non-Plus file name. Check the photo page before commercial use.
+All photos on the site are now supplied by the project owner; none come from stock libraries. They are stored in `images/`, so the site loads no images from other servers.
 
 ## Public website (GitHub Pages)
 

@@ -288,11 +288,14 @@ body::before {
   background: var(--ivory-2);
   overflow: hidden;
 }
+/* Café interior (1536×1024, 3:2). The frame is narrower than the photo at every width
+   (5:4 on phones, ~1.0–1.4 on desktop), so only the sides are trimmed and nothing is
+   stretched. 52% keeps the counter (~37–72% across) centred with seating on both sides. */
 .hero-media img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: 50% 62%;
+  object-position: 52% 50%;
 }
 
 @media (min-width: 900px) {
@@ -312,7 +315,6 @@ body::before {
   .hero-media img {
     position: absolute;
     inset: 0;
-    object-position: 50% 58%;
   }
 }
 
