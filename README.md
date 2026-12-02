@@ -68,7 +68,9 @@ The hero is the only Unsplash photo. It is stored in the project (the Unsplash l
 
 **https://talal705.github.io/rawq-cafe/** is served by GitHub Pages from the `main` branch of the public repository `talal705/rawq-cafe`. Anyone can open it; only the account owner can change it. To update the site, commit and push to `main`; GitHub republishes within a minute or two.
 
-For search engines the page has a description, a canonical address, link-preview tags with `images/og-rawq.jpg` (1200×630), and a `WebSite` description in JSON-LD. `robots.txt` allows crawling and points to `sitemap.xml`. There is deliberately no business or map listing: رَوق is a fictional brand. Google lists the site after it is submitted in Google Search Console (see below) and crawled; that can take days and is up to Google.
+For search engines the page has a description, a canonical address, link-preview tags with `images/og-rawq.jpg` (1200×630), and a `WebSite` description in JSON-LD. `sitemap.xml` lists the page. (`robots.txt` is included for completeness, but crawlers only read it at a domain's root, so for this sub-folder site the sitemap is submitted directly instead.) There is deliberately no business or map listing: رَوق is a fictional brand.
+
+**Google Search Console (2 Dec 2026):** the property `https://talal705.github.io/rawq-cafe/` was added and verified with the HTML file `googlea762e76d06f10629.html` (keep that file, or verification is lost). `sitemap.xml` was submitted, and indexing of the home page was requested through URL inspection. When the site appears in Google results is up to Google; it usually takes from a few days to a few weeks.
 
 `.nojekyll` tells GitHub to serve the files as they are. `.gitignore` keeps local-only files (preview config, review screenshots) out of the repository.
 
