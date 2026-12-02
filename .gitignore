@@ -1,0 +1,5 @@
+# Local-only: preview server config, review screenshots, local bundle check
+.claude/
+screenshots/
+_artifact-test.html
+.DS_Store

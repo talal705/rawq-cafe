@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://talal705.github.io/rawq-cafe/sitemap.xml
