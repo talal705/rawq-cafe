@@ -6,6 +6,9 @@
    ========================================================================== */
 
 :root {
+  /* Light-only design: keeps browsers' automatic dark mode from inverting it. */
+  color-scheme: only light;
+
   --ivory: #F4EDE1;
   --ivory-2: #EAE0CF;
   --espresso: #2A1C15;
@@ -13,6 +16,10 @@
   --copper: #A86234;
   --copper-ink: #8A4B22;
   --line: rgba(42, 28, 21, 0.16);
+  /* Menu-card text sits on beige panels sampled from the photos, so it is darker than
+     the page text: names and prices in near-black espresso, details in deep brown. */
+  --card-ink: #1E120B;
+  --card-ink-2: #33231A;
 
   --font-display: "Markazi Text", "Noto Naskh Arabic", serif;
   --font-body: "IBM Plex Sans Arabic", "Segoe UI", Tahoma, sans-serif;
@@ -447,17 +454,19 @@ body::before {
   padding: 1.25rem 1.25rem 1.6rem;
 }
 
+.tile-info { color: var(--card-ink); }
+
 .tile-tag {
   margin-block-end: 0.35rem;
   font-size: 0.95rem;
-  font-weight: 500;
-  color: #6E3A18;
+  font-weight: 600;
+  color: #5A2C10;
 }
 
 .tile-name {
   max-width: 26rem;
   padding-block-end: 0.55rem;
-  border-block-end: 1px solid rgba(42, 28, 21, 0.3);
+  border-block-end: 1px solid rgba(30, 18, 11, 0.45);
   font-family: var(--font-display);
   font-weight: 600;
   font-size: clamp(2.3rem, 1.6rem + 2.4vw, 3.75rem);
@@ -469,7 +478,7 @@ body::before {
   margin-block: 0.8rem 1rem;
   font-size: 1rem;
   line-height: 1.7;
-  color: #4A372C;
+  color: var(--card-ink-2);
 }
 
 .sizes { display: grid; gap: 0.35rem; max-width: 26rem; }
@@ -480,12 +489,12 @@ body::before {
   gap: 0.15rem 0.4rem;
   font-size: 0.95rem;
 }
-.size-name { font-weight: 500; white-space: nowrap; }
-.size-ml { color: #4A372C; white-space: nowrap; }
+.size-name { font-weight: 600; white-space: nowrap; }
+.size-ml { color: var(--card-ink-2); white-space: nowrap; }
 .size-leader {
   flex: 1;
   min-width: 0.5rem;
-  border-block-end: 1px dotted rgba(42, 28, 21, 0.4);
+  border-block-end: 1px dotted rgba(30, 18, 11, 0.55);
   transform: translateY(-0.3em);
 }
 .size-price {
