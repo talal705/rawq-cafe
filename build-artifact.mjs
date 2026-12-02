@@ -26,6 +26,7 @@ const bodyInner = html.slice(html.indexOf('>', bodyOpen) + 1, html.lastIndexOf('
 if (js.includes('</script')) throw new Error('app.js contains </script');
 
 const page = `<title>${title}</title>
+<meta name="darkreader-lock">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 ${fonts}
