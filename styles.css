@@ -573,13 +573,9 @@ body::before {
   border-block-start: 1px solid var(--line);
   scroll-margin-top: var(--header-h);
 }
-.story-grid {
-  display: grid;
-  gap: 2rem;
-}
-/* Landscape window view (1721×914). The cup sits at ~61% across, ~67% down; the window
-   spans ~7–72% of the width. Each frame keeps the cup near its centre with the view
-   beside it. Phones: 4:5, showing ~38–80% of the width so the cup stays large enough to read. */
+/* Landscape window view (1721×914), the section's only content. The cup sits at ~61%
+   across, ~67% down; the window spans ~7–72% of the width.
+   Phones: 4:5, showing ~38–80% of the width so the cup stays large enough to read. */
 .story-media img {
   width: 100%;
   height: auto; /* let aspect-ratio set the height, not the img height attribute */
@@ -589,35 +585,15 @@ body::before {
   border-radius: var(--radius-media);
   background: var(--ivory-2);
 }
-/* Wider screens: 4:3, showing ~18–89% of the width, so more of the window comes in. */
+/* Wider screens: the photo spans the section at its own proportions, uncropped. */
 @media (min-width: 600px) {
-  .story-media img {
-    aspect-ratio: 4 / 3;
-    object-position: 62% 50%;
-  }
+  .story-media img { aspect-ratio: 1721 / 914; }
 }
 .story-media figcaption {
   margin-block-start: 0.6rem;
   font-size: 0.9rem;
   color: var(--espresso-2);
 }
-.story-copy p {
-  max-width: 34em;
-  margin-block-start: 1.25rem;
-  font-family: var(--font-display);
-  font-size: clamp(1.45rem, 1.2rem + 0.8vw, 1.9rem);
-  line-height: 1.6;
-}
-
-@media (min-width: 900px) {
-  .story-grid {
-    /* The photo takes the larger share so the cup on the table reads clearly. */
-    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
-    gap: clamp(3rem, 6vw, 7rem);
-    align-items: center;
-  }
-}
-
 /* ---------- Visit ---------- */
 
 .visit {
